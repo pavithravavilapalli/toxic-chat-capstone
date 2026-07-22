@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+ml/checkpoints/*.pkl
+ml/checkpoints/metrics.json
+
+# Data (git-ignored per roadmap Section 2.4)
+data/*.db
+data/*.csv
+data/*.md
+!data/.gitkeep
+
+# Notebook outputs
+analytics/notebooks/*.png
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store

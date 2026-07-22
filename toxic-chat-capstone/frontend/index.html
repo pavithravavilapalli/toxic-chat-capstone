@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toxic Chat Moderation Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo-section">
+      <h1>Toxic Moderation AI</h1>
+      <p>Real-time threat classification &amp; user cooldown analytics</p>
+    </div>
+    <div class="status-indicator">
+      <div class="status-dot"></div>
+      <span>Platform Live</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Anomaly Alert Banner -->
+    <div id="anomaly-alert-banner" class="anomaly-alert-banner" style="display: none;"></div>
+
+    <!-- Top Level KPI Cards -->
+    <section class="kpi-row">
+      <div class="kpi-card">
+        <div class="kpi-content">
+          <span class="kpi-value" id="kpi-total">&ndash;</span>
+          <span class="kpi-label">Total Messages</span>
+        </div>
+        <div class="kpi-icon-wrapper">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-content">
+          <span class="kpi-value" id="kpi-toxic">&ndash;</span>
+          <span class="kpi-label">Toxic Flagged</span>
+        </div>
+        <div class="kpi-icon-wrapper" style="color: var(--bad)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-content">
+          <span class="kpi-value" id="kpi-rate">&ndash;</span>
+          <span class="kpi-label">Toxicity Rate</span>
+        </div>
+        <div class="kpi-icon-wrapper" style="color: var(--warn)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+        </div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-content">
+          <span class="kpi-value" id="kpi-banned">&ndash;</span>
+          <span class="kpi-label">Banned / Muted</span>
+        </div>
+        <div class="kpi-icon-wrapper" style="color: var(--accent-light)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Section split -->
+    <div class="dashboard-grid">
+      <!-- Left side: Send Message -->
+      <section class="panel">
+        <h2>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          Post Live Message
+        </h2>
+        <form id="message-form">
+          <div class="form-input-group">
+            <label for="username">Username</label>
+            <input id="username" name="username" required placeholder="e.g. alice" />
+          </div>
+          <div class="form-input-group">
+            <label for="message_text">Message Content</label>
+            <input id="message_text" name="message_text" required placeholder="Type a chat message..." />
+          </div>
+          <button type="submit" id="submit-btn">
+            <span>Send Message</span>
+          </button>
+          <div id="form-status"></div>
+        </form>
+        <div id="classification-result"></div>
+      </section>
+
+      <!-- Right side: Tabs (Recent Messages & Users) -->
+      <section class="panel">
+        <div class="tab-header">
+          <div class="tabs">
+            <button class="tab-btn active" id="tab-messages">Live Feed</button>
+            <button class="tab-btn" id="tab-users">User Directory</button>
+          </div>
+        </div>
+
+        <!-- Live Feed Tab Content -->
+        <div class="tab-content active" id="content-messages">
+          <div class="filter-bar">
+            <input id="search-messages" placeholder="Search by message or user..." />
+            <select id="filter-toxic">
+              <option value="all">All Traffic</option>
+              <option value="toxic">Flagged Only</option>
+              <option value="clean">Clean Only</option>
+            </select>
+          </div>
+          <div class="table-wrapper">
+            <table id="messages-table">
+              <thead>
+                <tr>
+                  <th>User</th>
+                  <th>Message</th>
+                  <th>Status</th>
+                  <th>Confidence</th>
+                  <th>Time</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- User Directory Tab Content -->
+        <div class="tab-content" id="content-users">
+          <div class="filter-bar">
+            <input id="search-users" placeholder="Search user profile..." />
+          </div>
+          <div class="table-wrapper">
+            <table id="users-table">
+              <thead>
+                <tr>
+                  <th>User</th>
+                  <th>Warnings</th>
+                  <th>Status</th>
+                  <th>Muted Until / Joined</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Charts Section -->
+    <section class="chart-grid">
+      <div class="panel">
+        <h2>Toxicity Distribution</h2>
+        <div class="chart-container" id="chart-category"></div>
+      </div>
+      <div class="panel">
+        <h2>Recidivism Escalation Rate</h2>
+        <div class="chart-container" id="chart-warnings"></div>
+      </div>
+      <div class="panel wide">
+        <h2>Historical Toxicity Trend &amp; Volume (Last 30 Days)</h2>
+        <div class="chart-container" id="chart-timeseries"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Tooltip Container -->
+  <div id="chart-tooltip"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

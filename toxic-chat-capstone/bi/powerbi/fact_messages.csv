@@ -1,0 +1,565 @@
+id,user_id,message_text,is_toxic,toxicity_category,confidence_score,created_at,contributing_terms
+1,27,congrats on the promotion well deserved,0,none,0.9839,2026-06-18 14:35:57.641992,
+2,20,have a great trip stay safe,0,none,0.9738,2026-04-17 12:30:43.645992,
+3,21,that was a great match well played,0,none,0.9683,2026-04-17 13:13:04.651714,
+4,39,congrats on the promotion well deserved,0,none,0.9839,2026-05-17 15:59:08.656521,
+5,14,get lost you useless waste of time,1,toxic,0.7743,2026-07-15 04:27:52.660086,"get lost,waste,useles,get,lost"
+6,31,shut up nobody asked you,1,toxic,0.841,2026-05-22 02:52:17.664815,"shut,nobody"
+7,27,you are the dumbest person here,0,none,0.8569,2026-07-09 22:44:02.668136,
+8,27,thank you for being patient with me,0,none,0.998,2026-07-15 01:11:14.671602,
+9,16,looking forward to the weekend,0,none,0.9943,2026-06-14 14:50:59.676089,
+10,22,i appreciate you taking the time to explain,0,none,0.9979,2026-07-05 09:10:42.682240,
+11,33,does anyone know a good restaurant nearby,0,none,0.9915,2026-07-05 22:27:00.686486,
+12,25,nice work on the project everyone,0,none,0.9174,2026-04-27 09:10:53.691638,
+13,14,hey how's it going today,0,none,0.9012,2026-06-03 06:02:17.694955,
+14,11,good game everyone that was fun,0,none,0.9718,2026-04-26 20:00:16.701083,
+15,35,stop talking you sound so dumb,1,toxic,0.8382,2026-07-14 13:39:42.705452,"dumb,stop talk,stop,sound"
+16,22,appreciate the feedback ill fix it,0,none,0.9938,2026-06-21 03:35:50.710392,
+17,35,this tutorial explained it really well,0,none,0.98,2026-04-23 10:35:01.713453,
+18,27,this tutorial explained it really well,0,none,0.98,2026-05-21 06:29:46.717774,
+19,9,have a great trip stay safe,0,none,0.9738,2026-07-11 09:33:57.721067,
+20,12,appreciate the feedback ill fix it,0,none,0.9938,2026-05-21 23:41:31.725228,
+21,4,appreciate the feedback ill fix it,0,none,0.9938,2026-04-27 09:37:04.728509,
+22,39,nobody likes you just go away,1,toxic,0.537,2026-05-29 10:43:46.732567,"lik,go away,go,nobody,away"
+23,30,that was a great match well played,0,none,0.9683,2026-06-30 08:38:12.736192,
+24,30,have a great trip stay safe,0,none,0.9738,2026-07-13 22:01:45.743341,
+25,9,appreciate the feedback ill fix it,0,none,0.9938,2026-05-05 22:00:03.747163,
+26,17,great job on the presentation,0,none,0.9478,2026-04-17 08:51:57.751594,
+27,13,thanks for the quick response,0,none,0.9892,2026-06-28 23:46:05.757143,
+28,30,you are worthless and useless,1,toxic,0.7372,2026-07-14 22:13:52.762356,"worthles,useles"
+29,29,can we reschedule the meeting,0,none,0.9308,2026-06-19 09:57:07.768397,
+30,37,congrats on the promotion well deserved,0,none,0.9839,2026-06-01 23:58:01.773077,
+31,26,you're an idiot get lost,1,"toxic,insult",0.9981,2026-05-26 02:01:28.777272,"idiot,get lost,re idiot,re,get"
+32,31,thanks for the quick response,0,none,0.9892,2026-06-29 14:33:45.781417,
+33,32,have a great trip stay safe,0,none,0.9738,2026-05-25 05:25:33.785492,
+34,6,that was a great match well played,0,none,0.9683,2026-05-20 22:56:17.790041,
+35,26,i appreciate you taking the time to explain,0,none,0.9979,2026-07-05 21:10:17.793994,
+36,4,this tutorial explained it really well,0,none,0.98,2026-06-05 00:55:11.796918,
+37,34,the new update fixed my issue thanks,0,none,0.9993,2026-04-20 01:53:48.803164,
+38,6,you're an idiot get lost,1,"toxic,insult",0.9981,2026-07-13 15:49:08.806490,"idiot,get lost,re idiot,re,get"
+39,13,i appreciate you taking the time to explain,0,none,0.9979,2026-06-14 19:05:35.809833,
+40,29,hey how's it going today,0,none,0.9012,2026-07-15 02:06:43.812856,
+41,26,this tutorial explained it really well,0,none,0.98,2026-06-10 04:39:39.821791,
+42,27,nobody likes you just go away,1,toxic,0.537,2026-06-11 23:47:12.824483,"lik,go away,go,nobody,away"
+43,1,i cant stand how stupid you are,1,"toxic,insult",0.9882,2026-05-05 18:23:19.828737,"stupid,cant"
+44,11,can you send me the file when you get a chance,0,none,0.9228,2026-07-03 11:28:58.832863,
+45,8,can you send me the file when you get a chance,0,none,0.9228,2026-06-12 12:09:05.838587,
+46,8,hey how's it going today,0,none,0.9012,2026-05-30 12:11:37.842679,
+47,3,can you send me the file when you get a chance,0,none,0.9228,2026-07-15 00:00:08.846453,
+48,15,let me know if you need anything,0,none,0.9825,2026-07-03 10:13:06.851068,
+49,35,stop talking you sound so dumb,1,toxic,0.8382,2026-05-07 01:54:07.854245,"dumb,stop talk,stop,sound"
+50,13,you are worthless and useless,1,toxic,0.7372,2026-06-24 22:52:52.858478,"worthles,useles"
+51,32,welcome to the server glad to have you,0,none,0.9842,2026-05-10 23:33:19.860970,
+52,25,stop talking you sound so dumb,1,toxic,0.8382,2026-07-03 01:57:55.864116,"dumb,stop talk,stop,sound"
+53,27,thank you for being patient with me,0,none,0.998,2026-06-08 20:44:29.868266,
+54,30,looking forward to the weekend,0,none,0.9943,2026-05-12 06:24:59.873754,
+55,29,great job on the presentation,0,none,0.9478,2026-07-03 12:47:47.879258,
+56,36,that was a great match well played,0,none,0.9683,2026-05-28 02:58:10.885045,
+57,20,nobody cares what you think moron,1,"toxic,insult",0.8974,2026-05-30 17:52:37.892835,"moron,nobody,think"
+58,22,can we reschedule the meeting,0,none,0.9308,2026-05-06 09:49:27.898968,
+59,33,can you send me the file when you get a chance,0,none,0.9228,2026-06-14 22:22:45.903360,
+60,2,thanks so much for your help,0,none,0.9969,2026-07-03 02:51:55.907950,
+61,14,let me know if you need anything,0,none,0.9825,2026-07-05 04:08:51.911824,
+62,40,does anyone know a good restaurant nearby,0,none,0.9915,2026-06-13 20:48:41.915356,
+63,15,looking forward to the weekend,0,none,0.9943,2026-04-24 20:41:32.918917,
+64,37,good game everyone that was fun,0,none,0.9718,2026-07-01 23:11:20.921485,
+65,22,nobody likes you just go away,1,toxic,0.537,2026-07-08 19:39:47.924899,"lik,go away,go,nobody,away"
+66,6,can you send me the file when you get a chance,0,none,0.9228,2026-06-15 07:11:34.928721,
+67,15,can we reschedule the meeting,0,none,0.9308,2026-06-15 22:50:58.933443,
+68,15,thanks for the quick response,0,none,0.9892,2026-06-04 23:42:17.935861,
+69,36,good game everyone that was fun,0,none,0.9718,2026-07-07 12:29:23.938836,
+70,16,that was a great match well played,0,none,0.9683,2026-07-11 08:25:51.944343,
+71,14,shut up nobody asked you,1,toxic,0.841,2026-05-24 04:58:12.947610,"shut,nobody"
+72,27,hey how's it going today,0,none,0.9012,2026-05-31 11:29:09.949961,
+73,33,i cant stand how stupid you are,1,"toxic,insult",0.9882,2026-06-09 13:54:56.952950,"stupid,cant"
+74,39,welcome to the server glad to have you,0,none,0.9842,2026-04-24 18:02:32.955127,
+75,20,good game everyone that was fun,0,none,0.9718,2026-05-16 07:16:53.957134,
+76,13,hey how's it going today,0,none,0.9012,2026-05-31 05:35:38.960181,
+77,16,nobody cares what you think moron,1,"toxic,insult",0.8974,2026-07-03 06:28:20.962275,"moron,nobody,think"
+78,7,you're pathetic quit whining,1,toxic,0.9891,2026-04-28 01:11:40.965222,"pathetic,whin,quit,re"
+79,31,thank you for being patient with me,0,none,0.998,2026-07-12 22:59:46.971239,
+80,30,let me know if you need anything,0,none,0.9825,2026-06-21 11:10:15.974395,
+81,26,congrats on the promotion well deserved,0,none,0.9839,2026-05-22 09:47:54.976649,
+82,21,that was a great match well played,0,none,0.9683,2026-06-22 00:23:22.978874,
+83,21,this tutorial explained it really well,0,none,0.98,2026-05-05 11:33:03.982173,
+84,27,does anyone know a good restaurant nearby,0,none,0.9915,2026-05-30 02:30:10.984453,
+85,19,great job on the presentation,0,none,0.9478,2026-07-04 19:19:31.988623,
+86,39,let me know if you need anything,0,none,0.9825,2026-06-21 10:30:44.991031,
+87,16,you are worthless and useless,1,toxic,0.7372,2026-06-10 20:44:54.993812,"worthles,useles"
+88,18,great job on the presentation,0,none,0.9478,2026-05-18 13:00:22.996869,
+89,23,can we reschedule the meeting,0,none,0.9308,2026-04-28 17:43:31.999794,
+90,10,thanks for the quick response,0,none,0.9892,2026-06-19 14:38:00.004469,
+91,11,the new update fixed my issue thanks,0,none,0.9993,2026-06-15 15:04:41.008550,
+92,25,nobody likes you just go away,1,toxic,0.537,2026-07-10 12:36:13.010753,"lik,go away,go,nobody,away"
+93,33,nobody cares what you think moron,1,"toxic,insult",0.8974,2026-06-30 23:54:28.012703,"moron,nobody,think"
+94,11,let me know if you need anything,0,none,0.9825,2026-04-26 11:53:11.016290,
+95,17,does anyone know a good restaurant nearby,0,none,0.9915,2026-05-10 12:03:07.019210,
+96,19,nice work on the project everyone,0,none,0.9174,2026-07-12 05:36:17.022448,
+97,17,appreciate the feedback ill fix it,0,none,0.9938,2026-04-18 23:03:47.024767,
+98,29,hey how's it going today,0,none,0.9012,2026-05-07 04:07:30.028842,
+99,21,let me know if you need anything,0,none,0.9825,2026-07-12 11:40:12.032787,
+100,4,you are the dumbest person here,0,none,0.8569,2026-06-29 13:51:20.038519,
+101,5,thanks so much for your help,0,none,0.9969,2026-07-13 22:12:39.041475,
+102,15,does anyone know a good restaurant nearby,0,none,0.9915,2026-05-18 00:37:37.044761,
+103,5,i appreciate you taking the time to explain,0,none,0.9979,2026-05-05 16:07:30.050933,
+104,11,i appreciate you taking the time to explain,0,none,0.9979,2026-06-03 21:33:20.053264,
+105,29,let me know if you need anything,0,none,0.9825,2026-07-11 14:09:13.055754,
+106,9,nice work on the project everyone,0,none,0.9174,2026-05-23 21:09:36.059219,
+107,14,nice work on the project everyone,0,none,0.9174,2026-06-08 02:28:34.061784,
+108,38,you are so stupid and annoying,1,"toxic,obscene,insult",0.9996,2026-07-14 01:44:02.066621,"stupid,annoy"
+109,11,i appreciate you taking the time to explain,0,none,0.9979,2026-05-10 18:15:44.070599,
+110,29,looking forward to the weekend,0,none,0.9943,2026-07-06 23:18:25.073053,
+111,17,the new update fixed my issue thanks,0,none,0.9993,2026-06-27 08:36:52.075670,
+112,13,the new update fixed my issue thanks,0,none,0.9993,2026-07-08 00:59:26.079070,
+113,25,let me know if you need anything,0,none,0.9825,2026-06-07 21:20:27.081268,
+114,1,nobody likes you just go away,1,toxic,0.537,2026-07-08 08:26:15.084175,"lik,go away,go,nobody,away"
+115,7,that was a great match well played,0,none,0.9683,2026-07-09 06:30:23.086617,
+116,16,i appreciate you taking the time to explain,0,none,0.9979,2026-06-16 02:14:30.089277,
+117,2,thank you for being patient with me,0,none,0.998,2026-07-10 03:38:51.092092,
+118,2,this tutorial explained it really well,0,none,0.98,2026-06-21 13:11:17.094171,
+119,38,that was a great match well played,0,none,0.9683,2026-07-01 13:16:02.096632,
+120,39,the new update fixed my issue thanks,0,none,0.9993,2026-06-12 19:13:01.100600,
+121,3,can you send me the file when you get a chance,0,none,0.9228,2026-05-26 04:01:40.104088,
+122,2,you're pathetic quit whining,1,toxic,0.9891,2026-07-11 16:05:30.107202,"pathetic,whin,quit,re"
+123,11,the new update fixed my issue thanks,0,none,0.9993,2026-06-10 02:18:10.109273,
+124,4,quit crying you pathetic loser,1,"toxic,insult",0.9967,2026-07-02 19:55:28.112038,"pathetic,loser,cry,quit"
+125,24,thanks so much for your help,0,none,0.9969,2026-07-05 14:45:29.115318,
+126,9,thank you for being patient with me,0,none,0.998,2026-05-15 11:31:33.117618,
+127,32,thanks so much for your help,0,none,0.9969,2026-04-22 15:51:53.120664,
+128,32,i appreciate you taking the time to explain,0,none,0.9979,2026-05-24 10:25:21.123235,
+129,2,congrats on the promotion well deserved,0,none,0.9839,2026-04-22 14:15:07.126676,
+130,24,thanks for the quick response,0,none,0.9892,2026-06-06 10:50:36.130256,
+131,27,can you send me the file when you get a chance,0,none,0.9228,2026-05-23 02:45:46.133817,
+132,33,you are the dumbest person here,0,none,0.8569,2026-06-01 18:34:46.136167,
+133,31,let me know if you need anything,0,none,0.9825,2026-06-17 22:10:09.139393,
+134,1,hey how's it going today,0,none,0.9012,2026-07-04 04:54:31.141630,
+135,7,thank you for being patient with me,0,none,0.998,2026-05-03 03:14:13.143973,
+136,34,thank you for being patient with me,0,none,0.998,2026-04-21 22:15:18.147172,
+137,24,you are the dumbest person here,0,none,0.8569,2026-06-13 12:02:34.149223,
+138,20,thanks for the quick response,0,none,0.9892,2026-04-24 11:58:16.154213,
+139,18,does anyone know a good restaurant nearby,0,none,0.9915,2026-07-05 22:13:08.156635,
+140,2,you are worthless and useless,1,toxic,0.7372,2026-06-07 01:08:27.158829,"worthles,useles"
+141,35,that was a great match well played,0,none,0.9683,2026-07-05 09:04:53.162100,
+142,38,appreciate the feedback ill fix it,0,none,0.9938,2026-05-07 00:16:20.164293,
+143,15,let me know if you need anything,0,none,0.9825,2026-06-10 02:54:55.166955,
+144,37,this tutorial explained it really well,0,none,0.98,2026-07-09 06:29:39.169501,
+145,12,looking forward to the weekend,0,none,0.9943,2026-06-23 08:56:59.171593,
+146,3,i appreciate you taking the time to explain,0,none,0.9979,2026-05-05 13:22:53.173981,
+147,19,this tutorial explained it really well,0,none,0.98,2026-06-18 07:17:24.176367,
+148,20,can we reschedule the meeting,0,none,0.9308,2026-05-28 10:14:29.178482,
+149,37,can you send me the file when you get a chance,0,none,0.9228,2026-05-04 03:53:55.182013,
+150,11,you are the dumbest person here,0,none,0.8569,2026-07-04 19:17:37.184208,
+151,6,nobody cares what you think moron,1,"toxic,insult",0.8974,2026-07-13 14:32:44.186584,"moron,nobody,think"
+152,32,thanks so much for your help,0,none,0.9969,2026-05-13 10:31:49.190217,
+153,36,let me know if you need anything,0,none,0.9825,2026-07-12 21:07:34.192422,
+154,21,hey how's it going today,0,none,0.9012,2026-06-25 01:04:59.195624,
+155,16,congrats on the promotion well deserved,0,none,0.9839,2026-04-20 16:45:39.198210,
+156,19,quit crying you pathetic loser,1,"toxic,insult",0.9967,2026-05-04 07:37:30.200538,"pathetic,loser,cry,quit"
+157,6,can we reschedule the meeting,0,none,0.9308,2026-07-13 07:43:26.203322,
+158,34,get lost you useless waste of time,1,toxic,0.7743,2026-07-14 21:41:07.205335,"get lost,waste,useles,get,lost"
+159,1,that was a great match well played,0,none,0.9683,2026-05-09 15:46:46.207350,
+160,3,does anyone know a good restaurant nearby,0,none,0.9915,2026-07-14 13:55:56.210632,
+161,25,thank you for being patient with me,0,none,0.998,2026-06-14 02:18:43.213883,
+162,23,the new update fixed my issue thanks,0,none,0.9993,2026-06-20 01:54:15.217863,
+163,33,thanks so much for your help,0,none,0.9969,2026-07-12 02:49:02.220243,
+164,17,nice work on the project everyone,0,none,0.9174,2026-05-21 16:53:30.223230,
+165,8,stop being such a moron,1,"toxic,obscene,insult",0.9967,2026-07-15 09:43:03.225600,"moron,stop"
+166,27,good game everyone that was fun,0,none,0.9718,2026-05-27 05:57:06.227956,
+167,16,congrats on the promotion well deserved,0,none,0.9839,2026-06-16 17:15:20.230912,
+168,5,i appreciate you taking the time to explain,0,none,0.9979,2026-05-16 08:56:34.233506,
+169,16,does anyone know a good restaurant nearby,0,none,0.9915,2026-05-02 21:12:54.236646,
+170,14,you're pathetic quit whining,1,toxic,0.9891,2026-07-09 11:25:58.239158,"pathetic,whin,quit,re"
+171,3,good game everyone that was fun,0,none,0.9718,2026-07-09 18:57:07.241439,
+172,33,i appreciate you taking the time to explain,0,none,0.9979,2026-05-04 21:05:36.244445,
+173,2,good game everyone that was fun,0,none,0.9718,2026-06-08 13:59:37.248185,
+174,24,good game everyone that was fun,0,none,0.9718,2026-06-03 07:11:25.251880,
+175,39,can you send me the file when you get a chance,0,none,0.9228,2026-07-14 16:15:33.254169,
+176,10,thanks for the quick response,0,none,0.9892,2026-04-20 17:48:49.257587,
+177,22,can you send me the file when you get a chance,0,none,0.9228,2026-07-05 19:34:24.261109,
+178,4,let me know if you need anything,0,none,0.9825,2026-05-20 02:46:58.265430,
+179,29,welcome to the server glad to have you,0,none,0.9842,2026-07-15 07:05:06.267755,
+180,35,thank you for being patient with me,0,none,0.998,2026-07-13 21:18:13.272634,
+181,3,you are so stupid and annoying,1,"toxic,obscene,insult",0.9996,2026-06-03 23:10:56.274889,"stupid,annoy"
+182,7,thanks so much for your help,0,none,0.9969,2026-07-14 11:38:57.277480,
+183,31,shut up nobody asked you,1,toxic,0.841,2026-04-30 16:54:57.280252,"shut,nobody"
+184,17,you are worthless and useless,1,toxic,0.7372,2026-07-03 22:53:27.282397,"worthles,useles"
+185,14,have a great trip stay safe,0,none,0.9738,2026-06-26 06:15:34.285165,
+186,3,congrats on the promotion well deserved,0,none,0.9839,2026-07-01 12:50:21.287460,
+187,17,this tutorial explained it really well,0,none,0.98,2026-04-19 07:52:24.289819,
+188,17,thank you for being patient with me,0,none,0.998,2026-06-30 19:15:40.292992,
+189,7,get out of here loser,1,"toxic,insult",0.9475,2026-07-02 11:01:58.295291,"loser,get"
+190,38,nice work on the project everyone,0,none,0.9174,2026-06-05 07:24:52.297406,
+191,21,stop talking you sound so dumb,1,toxic,0.8382,2026-06-28 01:20:40.301005,"dumb,stop talk,stop,sound"
+192,11,does anyone know a good restaurant nearby,0,none,0.9915,2026-07-15 09:54:31.303698,
+193,23,can you send me the file when you get a chance,0,none,0.9228,2026-07-10 19:47:12.307184,
+194,18,this tutorial explained it really well,0,none,0.98,2026-07-09 19:22:43.309636,
+195,34,great job on the presentation,0,none,0.9478,2026-06-03 03:01:05.312835,
+196,30,have a great trip stay safe,0,none,0.9738,2026-07-13 17:03:02.314937,
+197,38,welcome to the server glad to have you,0,none,0.9842,2026-07-11 16:37:12.317018,
+198,25,can we reschedule the meeting,0,none,0.9308,2026-04-21 21:59:09.319899,
+199,13,i hate this stupid group,1,"toxic,obscene,insult",0.9996,2026-07-14 03:54:00.322421,"stupid,hate,group"
+200,25,thanks for the quick response,0,none,0.9892,2026-07-06 09:08:09.324649,
+201,20,this tutorial explained it really well,0,none,0.98,2026-06-26 22:07:25.327962,
+202,6,appreciate the feedback ill fix it,0,none,0.9938,2026-04-20 23:34:15.330333,
+203,19,the new update fixed my issue thanks,0,none,0.9993,2026-07-08 10:42:55.332763,
+204,38,hey how's it going today,0,none,0.9012,2026-06-18 01:04:02.335377,
+205,13,thank you for being patient with me,0,none,0.998,2026-05-11 14:33:17.337459,
+206,30,appreciate the feedback ill fix it,0,none,0.9938,2026-07-12 14:04:14.339718,
+207,13,i appreciate you taking the time to explain,0,none,0.9979,2026-06-08 08:48:58.343762,
+208,1,i hate this stupid group,1,"toxic,obscene,insult",0.9996,2026-05-24 05:52:23.349678,"stupid,hate,group"
+209,22,thanks so much for your help,0,none,0.9969,2026-07-09 20:07:28.351942,
+210,15,nice work on the project everyone,0,none,0.9174,2026-06-26 11:55:37.355344,
+211,29,thanks for the quick response,0,none,0.9892,2026-05-28 03:24:16.359002,
+212,6,stop talking you sound so dumb,1,toxic,0.8382,2026-06-28 01:57:02.362339,"dumb,stop talk,stop,sound"
+213,16,appreciate the feedback ill fix it,0,none,0.9938,2026-05-09 22:35:36.364575,
+214,31,welcome to the server glad to have you,0,none,0.9842,2026-07-03 18:17:59.366811,
+215,6,stop being such a moron,1,"toxic,obscene,insult",0.9967,2026-07-01 22:14:13.371002,"moron,stop"
+216,12,i appreciate you taking the time to explain,0,none,0.9979,2026-07-15 02:47:31.375078,
+217,34,this tutorial explained it really well,0,none,0.98,2026-06-16 05:30:36.377771,
+218,15,congrats on the promotion well deserved,0,none,0.9839,2026-06-13 17:57:54.379987,
+219,9,get lost you useless waste of time,1,toxic,0.7743,2026-05-09 00:25:23.382842,"get lost,waste,useles,get,lost"
+220,40,hey how's it going today,0,none,0.9012,2026-06-22 19:54:06.385592,
+221,6,i appreciate you taking the time to explain,0,none,0.9979,2026-05-09 01:28:41.388330,
+222,13,shut up nobody asked you,1,toxic,0.841,2026-06-06 14:31:49.391109,"shut,nobody"
+223,5,can you send me the file when you get a chance,0,none,0.9228,2026-05-02 06:40:46.393383,
+224,32,hey how's it going today,0,none,0.9012,2026-05-29 12:48:49.396210,
+225,1,does anyone know a good restaurant nearby,0,none,0.9915,2026-05-20 22:11:45.399131,
+226,6,thanks for the quick response,0,none,0.9892,2026-07-12 15:53:24.401541,
+227,18,thank you for being patient with me,0,none,0.998,2026-06-07 16:39:32.404529,
+228,27,let me know if you need anything,0,none,0.9825,2026-06-27 02:47:48.407219,
+229,8,nice work on the project everyone,0,none,0.9174,2026-07-02 01:51:15.410174,
+230,13,can we reschedule the meeting,0,none,0.9308,2026-05-29 19:02:58.412472,
+231,35,hey how's it going today,0,none,0.9012,2026-05-16 00:01:19.415383,
+232,31,can you send me the file when you get a chance,0,none,0.9228,2026-04-30 04:56:07.418163,
+233,23,thank you for being patient with me,0,none,0.998,2026-07-09 00:57:23.420404,
+234,18,that was a great match well played,0,none,0.9683,2026-06-15 22:48:24.422797,
+235,11,good game everyone that was fun,0,none,0.9718,2026-07-12 19:22:19.425398,
+236,36,you are worthless and useless,1,toxic,0.7372,2026-05-18 16:32:39.427597,"worthles,useles"
+237,1,that was a great match well played,0,none,0.9683,2026-07-15 11:15:58.430698,
+238,33,nobody likes you just go away,1,toxic,0.537,2026-04-20 04:34:21.434216,"lik,go away,go,nobody,away"
+239,6,this tutorial explained it really well,0,none,0.98,2026-04-21 22:43:23.437398,
+240,8,appreciate the feedback ill fix it,0,none,0.9938,2026-05-28 18:39:21.439603,
+241,18,can you send me the file when you get a chance,0,none,0.9228,2026-06-30 11:15:09.446033,
+242,2,congrats on the promotion well deserved,0,none,0.9839,2026-07-03 13:03:50.449793,
+243,30,congrats on the promotion well deserved,0,none,0.9839,2026-05-11 08:13:49.453159,
+244,22,looking forward to the weekend,0,none,0.9943,2026-07-14 10:54:27.455916,
+245,11,looking forward to the weekend,0,none,0.9943,2026-04-30 01:00:09.459135,
+246,21,this tutorial explained it really well,0,none,0.98,2026-07-10 16:28:52.461545,
+247,18,looking forward to the weekend,0,none,0.9943,2026-06-14 21:53:37.463753,
+248,23,welcome to the server glad to have you,0,none,0.9842,2026-07-15 02:56:16.466837,
+249,28,stop being such a moron,1,"toxic,obscene,insult",0.9967,2026-07-03 13:34:48.469685,"moron,stop"
+250,26,this tutorial explained it really well,0,none,0.98,2026-05-07 22:03:04.472917,
+251,39,thanks so much for your help,0,none,0.9969,2026-05-09 04:48:00.475170,
+252,21,does anyone know a good restaurant nearby,0,none,0.9915,2026-07-14 00:36:35.477474,
+253,10,the new update fixed my issue thanks,0,none,0.9993,2026-07-10 22:18:08.480539,
+254,1,appreciate the feedback ill fix it,0,none,0.9938,2026-06-17 21:08:08.482978,
+255,30,congrats on the promotion well deserved,0,none,0.9839,2026-06-04 00:44:21.486223,
+256,7,appreciate the feedback ill fix it,0,none,0.9938,2026-05-28 23:44:13.489666,
+257,12,get out of here loser,1,"toxic,insult",0.9475,2026-05-10 23:32:53.493167,"loser,get"
+258,12,get lost you useless waste of time,1,toxic,0.7743,2026-05-30 01:24:35.495716,"get lost,waste,useles,get,lost"
+259,19,have a great trip stay safe,0,none,0.9738,2026-06-17 12:09:03.497973,
+260,38,get lost you useless waste of time,1,toxic,0.7743,2026-05-22 23:19:47.501044,"get lost,waste,useles,get,lost"
+261,3,looking forward to the weekend,0,none,0.9943,2026-06-14 07:00:55.503281,
+262,25,can you send me the file when you get a chance,0,none,0.9228,2026-07-01 14:34:05.507062,
+263,32,thanks so much for your help,0,none,0.9969,2026-07-09 19:40:26.509510,
+264,28,thanks so much for your help,0,none,0.9969,2026-07-05 21:44:05.511869,
+265,12,the new update fixed my issue thanks,0,none,0.9993,2026-06-16 19:10:27.514870,
+266,12,quit crying you pathetic loser,1,"toxic,insult",0.9967,2026-05-17 12:14:11.517129,"pathetic,loser,cry,quit"
+267,39,thanks so much for your help,0,none,0.9969,2026-06-16 21:39:37.519580,
+268,33,thank you for being patient with me,0,none,0.998,2026-05-29 05:52:39.525868,
+269,15,good game everyone that was fun,0,none,0.9718,2026-07-07 13:08:41.529744,
+270,34,appreciate the feedback ill fix it,0,none,0.9938,2026-07-03 02:30:57.532004,
+271,6,thanks for the quick response,0,none,0.9892,2026-05-17 17:09:27.535158,
+272,36,get lost you useless waste of time,1,toxic,0.7743,2026-06-09 12:47:18.538591,"get lost,waste,useles,get,lost"
+273,37,thanks so much for your help,0,none,0.9969,2026-07-15 09:15:40.542664,
+274,10,you're an idiot get lost,1,"toxic,insult",0.9981,2026-07-04 15:55:20.545147,"idiot,get lost,re idiot,re,get"
+275,37,good game everyone that was fun,0,none,0.9718,2026-06-25 05:10:40.550845,
+276,13,nice work on the project everyone,0,none,0.9174,2026-05-12 11:32:28.553196,
+277,32,welcome to the server glad to have you,0,none,0.9842,2026-04-24 01:15:15.556470,
+278,10,appreciate the feedback ill fix it,0,none,0.9938,2026-06-22 02:00:46.558713,
+279,11,does anyone know a good restaurant nearby,0,none,0.9915,2026-05-07 19:09:27.563106,
+280,23,let me know if you need anything,0,none,0.9825,2026-05-11 05:56:33.566227,
+281,13,let me know if you need anything,0,none,0.9825,2026-04-27 08:49:31.569257,
+282,8,great job on the presentation,0,none,0.9478,2026-07-13 00:14:29.571754,
+283,26,can you send me the file when you get a chance,0,none,0.9228,2026-07-06 17:12:30.573937,
+284,12,congrats on the promotion well deserved,0,none,0.9839,2026-05-14 18:18:26.577090,
+285,38,can you send me the file when you get a chance,0,none,0.9228,2026-06-25 17:20:34.579454,
+286,22,hey how's it going today,0,none,0.9012,2026-05-30 05:04:13.581802,
+287,29,you're a disgusting waste of space,1,"toxic,insult",0.8203,2026-05-22 03:21:38.584577,"disgust,waste,re,space"
+288,6,welcome to the server glad to have you,0,none,0.9842,2026-05-25 08:50:08.586627,
+289,16,does anyone know a good restaurant nearby,0,none,0.9915,2026-06-13 19:02:38.588638,
+290,19,have a great trip stay safe,0,none,0.9738,2026-07-15 02:27:11.592692,
+291,22,can we reschedule the meeting,0,none,0.9308,2026-06-30 22:17:45.595090,
+292,24,that was a great match well played,0,none,0.9683,2026-07-06 18:13:37.597981,
+293,24,i appreciate you taking the time to explain,0,none,0.9979,2026-05-31 00:01:52.600479,
+294,31,thanks for the quick response,0,none,0.9892,2026-06-29 18:12:15.603520,
+295,14,appreciate the feedback ill fix it,0,none,0.9938,2026-06-02 23:49:47.606772,
+296,4,good game everyone that was fun,0,none,0.9718,2026-06-13 14:22:36.609302,
+297,12,i appreciate you taking the time to explain,0,none,0.9979,2026-06-01 08:04:26.612472,
+298,9,great job on the presentation,0,none,0.9478,2026-04-24 06:35:47.615050,
+299,36,great job on the presentation,0,none,0.9478,2026-04-17 21:11:55.618175,
+300,14,let me know if you need anything,0,none,0.9825,2026-06-21 20:39:12.620616,
+301,31,hey how's it going today,0,none,0.9012,2026-07-12 18:37:06.622827,
+302,6,nobody likes you just go away,1,toxic,0.537,2026-06-19 15:03:46.625994,"lik,go away,go,nobody,away"
+303,21,this tutorial explained it really well,0,none,0.98,2026-07-12 17:19:49.628428,
+304,8,looking forward to the weekend,0,none,0.9943,2026-07-15 00:35:16.631611,
+305,11,looking forward to the weekend,0,none,0.9943,2026-07-04 14:15:24.633775,
+306,36,can we reschedule the meeting,0,none,0.9308,2026-05-29 08:02:03.635776,
+307,17,can you send me the file when you get a chance,0,none,0.9228,2026-06-21 03:07:15.638047,
+308,21,you're pathetic quit whining,1,toxic,0.9891,2026-05-04 04:33:24.641693,"pathetic,whin,quit,re"
+309,14,looking forward to the weekend,0,none,0.9943,2026-05-10 02:36:49.644343,
+310,7,you are so stupid and annoying,1,"toxic,obscene,insult",0.9996,2026-06-09 22:58:52.647102,"stupid,annoy"
+311,13,that was a great match well played,0,none,0.9683,2026-07-07 07:33:52.652531,
+312,12,stop being such a moron,1,"toxic,obscene,insult",0.9967,2026-06-19 15:05:17.655008,"moron,stop"
+313,24,welcome to the server glad to have you,0,none,0.9842,2026-04-29 23:54:40.657814,
+314,32,that was a great match well played,0,none,0.9683,2026-04-29 06:36:07.660978,
+315,20,great job on the presentation,0,none,0.9478,2026-06-22 14:31:17.663323,
+316,2,thanks so much for your help,0,none,0.9969,2026-06-12 13:05:16.666347,
+317,33,let me know if you need anything,0,none,0.9825,2026-05-02 23:49:50.668726,
+318,29,i appreciate you taking the time to explain,0,none,0.9979,2026-06-23 18:29:37.670972,
+319,16,let me know if you need anything,0,none,0.9825,2026-05-20 08:22:07.673906,
+320,8,this tutorial explained it really well,0,none,0.98,2026-05-24 08:28:49.675966,
+321,1,stop talking you sound so dumb,1,toxic,0.8382,2026-05-14 07:22:40.678352,"dumb,stop talk,stop,sound"
+322,40,you are so stupid and annoying,1,"toxic,obscene,insult",0.9996,2026-07-07 07:43:57.681772,"stupid,annoy"
+323,7,thank you for being patient with me,0,none,0.998,2026-06-17 22:15:41.684162,
+324,35,get out of here loser,1,"toxic,insult",0.9475,2026-07-12 12:38:06.687571,"loser,get"
+325,18,have a great trip stay safe,0,none,0.9738,2026-07-14 14:34:40.689885,
+326,23,have a great trip stay safe,0,none,0.9738,2026-05-07 20:30:06.692124,
+327,38,hey how's it going today,0,none,0.9012,2026-05-06 14:16:59.695903,
+328,16,hey how's it going today,0,none,0.9012,2026-06-26 05:42:16.699469,
+329,21,appreciate the feedback ill fix it,0,none,0.9938,2026-04-28 04:15:22.702577,
+330,33,great job on the presentation,0,none,0.9478,2026-07-05 20:24:12.704737,
+331,12,does anyone know a good restaurant nearby,0,none,0.9915,2026-04-22 00:25:02.707095,
+332,17,i appreciate you taking the time to explain,0,none,0.9979,2026-04-18 19:27:37.710025,
+333,8,looking forward to the weekend,0,none,0.9943,2026-06-26 15:17:40.712330,
+334,28,the new update fixed my issue thanks,0,none,0.9993,2026-06-29 18:21:19.716091,
+335,25,nobody cares what you think moron,1,"toxic,insult",0.8974,2026-07-04 04:13:00.719893,"moron,nobody,think"
+336,34,you're an idiot get lost,1,"toxic,insult",0.9981,2026-05-27 08:42:06.723057,"idiot,get lost,re idiot,re,get"
+337,33,does anyone know a good restaurant nearby,0,none,0.9915,2026-06-22 08:26:27.725166,
+338,9,nice work on the project everyone,0,none,0.9174,2026-06-30 10:58:44.727723,
+339,17,you're pathetic quit whining,1,toxic,0.9891,2026-07-05 22:15:00.729893,"pathetic,whin,quit,re"
+340,26,nobody cares what you think moron,1,"toxic,insult",0.8974,2026-04-23 04:26:36.731920,"moron,nobody,think"
+341,32,congrats on the promotion well deserved,0,none,0.9839,2026-07-06 02:26:17.733844,
+342,32,can you send me the file when you get a chance,0,none,0.9228,2026-06-22 21:21:37.736983,
+343,24,you are the dumbest person here,0,none,0.8569,2026-04-19 23:08:14.739154,
+344,23,quit crying you pathetic loser,1,"toxic,insult",0.9967,2026-05-30 19:57:11.741386,"pathetic,loser,cry,quit"
+345,15,you're an idiot get lost,1,"toxic,insult",0.9981,2026-05-09 17:45:51.744349,"idiot,get lost,re idiot,re,get"
+346,27,great job on the presentation,0,none,0.9478,2026-07-15 01:54:35.749924,
+347,12,appreciate the feedback ill fix it,0,none,0.9938,2026-07-02 11:18:34.752309,
+348,16,that was a great match well played,0,none,0.9683,2026-07-15 00:59:16.754913,
+349,17,can we reschedule the meeting,0,none,0.9308,2026-06-04 23:02:45.757686,
+350,11,let me know if you need anything,0,none,0.9825,2026-07-15 02:35:53.761053,
+351,3,good game everyone that was fun,0,none,0.9718,2026-06-26 13:47:12.764259,
+352,39,let me know if you need anything,0,none,0.9825,2026-05-11 08:31:18.768234,
+353,6,great job on the presentation,0,none,0.9478,2026-06-26 23:03:35.771606,
+354,3,welcome to the server glad to have you,0,none,0.9842,2026-07-12 14:01:21.773923,
+355,5,this tutorial explained it really well,0,none,0.98,2026-06-12 18:37:35.777497,
+356,22,you're an idiot get lost,1,"toxic,insult",0.9981,2026-04-29 11:16:57.779899,"idiot,get lost,re idiot,re,get"
+357,7,congrats on the promotion well deserved,0,none,0.9839,2026-05-05 07:20:05.782014,
+358,21,thanks so much for your help,0,none,0.9969,2026-05-26 05:17:48.785689,
+359,34,does anyone know a good restaurant nearby,0,none,0.9915,2026-07-14 16:37:02.788298,
+360,8,let me know if you need anything,0,none,0.9825,2026-07-08 03:44:37.790895,
+361,28,have a great trip stay safe,0,none,0.9738,2026-06-18 05:12:00.793338,
+362,21,you are the dumbest person here,0,none,0.8569,2026-07-11 05:11:44.795734,
+363,4,that was a great match well played,0,none,0.9683,2026-06-21 23:14:10.798575,
+364,8,good game everyone that was fun,0,none,0.9718,2026-07-13 01:17:24.801147,
+365,23,thanks so much for your help,0,none,0.9969,2026-05-31 19:35:17.803380,
+366,17,looking forward to the weekend,0,none,0.9943,2026-07-09 01:50:08.806213,
+367,22,this tutorial explained it really well,0,none,0.98,2026-05-28 22:35:14.808445,
+368,26,thanks for the quick response,0,none,0.9892,2026-06-15 10:04:55.811532,
+369,34,looking forward to the weekend,0,none,0.9943,2026-05-31 15:50:00.813700,
+370,16,thanks for the quick response,0,none,0.9892,2026-07-04 11:15:50.815896,
+371,4,can you send me the file when you get a chance,0,none,0.9228,2026-06-07 13:19:09.818603,
+372,12,thank you for being patient with me,0,none,0.998,2026-06-23 21:43:35.821074,
+373,9,this tutorial explained it really well,0,none,0.98,2026-06-19 18:19:14.823539,
+374,21,does anyone know a good restaurant nearby,0,none,0.9915,2026-07-13 20:17:20.826371,
+375,33,thank you for being patient with me,0,none,0.998,2026-06-29 13:58:58.828411,
+376,34,thanks for the quick response,0,none,0.9892,2026-05-03 02:07:48.830377,
+377,32,hey how's it going today,0,none,0.9012,2026-06-27 19:39:34.833758,
+378,17,welcome to the server glad to have you,0,none,0.9842,2026-06-20 08:19:50.836715,
+379,36,does anyone know a good restaurant nearby,0,none,0.9915,2026-07-14 19:40:21.839983,
+380,12,looking forward to the weekend,0,none,0.9943,2026-04-20 04:00:01.842255,
+381,1,you're a disgusting waste of space,1,"toxic,insult",0.8203,2026-05-06 20:27:51.847707,"disgust,waste,re,space"
+382,10,congrats on the promotion well deserved,0,none,0.9839,2026-06-15 15:17:19.850072,
+383,36,looking forward to the weekend,0,none,0.9943,2026-07-06 10:19:04.852735,
+384,31,you're an idiot get lost,1,"toxic,insult",0.9981,2026-04-21 03:46:42.855209,"idiot,get lost,re idiot,re,get"
+385,15,can we reschedule the meeting,0,none,0.9308,2026-06-04 07:57:53.857438,
+386,14,thanks so much for your help,0,none,0.9969,2026-07-12 12:28:31.860123,
+387,28,you are worthless and useless,1,toxic,0.7372,2026-07-13 20:37:58.862311,"worthles,useles"
+388,16,good game everyone that was fun,0,none,0.9718,2026-07-11 19:53:19.864311,
+389,28,good game everyone that was fun,0,none,0.9718,2026-06-19 08:58:34.866836,
+390,24,stop being such a moron,1,"toxic,obscene,insult",0.9967,2026-05-02 22:16:34.868995,"moron,stop"
+391,23,the new update fixed my issue thanks,0,none,0.9993,2026-06-07 12:43:50.871444,
+392,20,get out of here loser,1,"toxic,insult",0.9475,2026-07-06 14:38:46.874617,"loser,get"
+393,10,stop being such a moron,1,"toxic,obscene,insult",0.9967,2026-05-03 12:32:19.877156,"moron,stop"
+394,23,you are worthless and useless,1,toxic,0.7372,2026-07-04 15:32:33.879397,"worthles,useles"
+395,6,great job on the presentation,0,none,0.9478,2026-06-11 04:51:40.882373,
+396,7,looking forward to the weekend,0,none,0.9943,2026-04-30 07:07:31.884433,
+397,25,thank you for being patient with me,0,none,0.998,2026-07-03 01:47:13.886489,
+398,38,stop talking you sound so dumb,1,toxic,0.8382,2026-06-14 16:16:22.889673,"dumb,stop talk,stop,sound"
+399,9,let me know if you need anything,0,none,0.9825,2026-06-30 22:28:15.891824,
+400,24,nice work on the project everyone,0,none,0.9174,2026-07-03 16:49:16.894465,
+401,28,i cant stand how stupid you are,1,"toxic,insult",0.9882,2026-07-12 16:05:22.896756,"stupid,cant"
+402,20,can you send me the file when you get a chance,0,none,0.9228,2026-05-11 09:19:07.899207,
+403,39,that was a great match well played,0,none,0.9683,2026-06-23 23:55:23.904961,
+404,40,you are worthless and useless,1,toxic,0.7372,2026-05-11 21:50:05.909626,"worthles,useles"
+405,35,you are worthless and useless,1,toxic,0.7372,2026-06-16 09:27:01.911687,"worthles,useles"
+406,1,great job on the presentation,0,none,0.9478,2026-06-27 08:26:14.913672,
+407,3,nice work on the project everyone,0,none,0.9174,2026-04-25 09:52:43.916353,
+408,5,i appreciate you taking the time to explain,0,none,0.9979,2026-05-24 00:28:16.918457,
+409,38,stop being such a moron,1,"toxic,obscene,insult",0.9967,2026-04-29 15:07:10.922095,"moron,stop"
+410,1,nobody likes you just go away,1,toxic,0.537,2026-07-08 15:00:02.924609,"lik,go away,go,nobody,away"
+411,19,can we reschedule the meeting,0,none,0.9308,2026-07-05 08:16:29.926841,
+412,37,good game everyone that was fun,0,none,0.9718,2026-05-09 18:54:06.929545,
+413,15,have a great trip stay safe,0,none,0.9738,2026-06-10 12:33:37.931924,
+414,17,can you send me the file when you get a chance,0,none,0.9228,2026-05-03 04:23:52.934280,
+415,38,you are so stupid and annoying,1,"toxic,obscene,insult",0.9996,2026-05-21 13:20:36.937648,"stupid,annoy"
+416,24,congrats on the promotion well deserved,0,none,0.9839,2026-05-19 02:39:20.942716,
+417,15,that was a great match well played,0,none,0.9683,2026-06-08 23:14:56.945381,
+418,1,can we reschedule the meeting,0,none,0.9308,2026-05-21 06:39:11.947605,
+419,24,thanks so much for your help,0,none,0.9969,2026-07-15 06:36:16.950373,
+420,32,good game everyone that was fun,0,none,0.9718,2026-06-05 09:18:38.952539,
+421,17,hey how's it going today,0,none,0.9012,2026-04-26 02:51:13.954495,
+422,36,you're pathetic quit whining,1,toxic,0.9891,2026-05-04 09:23:22.956955,"pathetic,whin,quit,re"
+423,16,get out of here loser,1,"toxic,insult",0.9475,2026-05-07 17:32:47.959039,"loser,get"
+424,7,let me know if you need anything,0,none,0.9825,2026-06-08 05:57:31.962303,
+425,2,this tutorial explained it really well,0,none,0.98,2026-07-15 07:46:17.965172,
+426,14,quit crying you pathetic loser,1,"toxic,insult",0.9967,2026-07-13 22:01:17.967214,"pathetic,loser,cry,quit"
+427,25,you're a disgusting waste of space,1,"toxic,insult",0.8203,2026-06-03 04:09:59.969242,"disgust,waste,re,space"
+428,31,have a great trip stay safe,0,none,0.9738,2026-06-08 19:47:59.971763,
+429,6,congrats on the promotion well deserved,0,none,0.9839,2026-06-15 14:47:01.973800,
+430,4,great job on the presentation,0,none,0.9478,2026-06-22 07:54:57.975821,
+431,16,hey how's it going today,0,none,0.9012,2026-05-22 19:02:49.978526,
+432,7,appreciate the feedback ill fix it,0,none,0.9938,2026-06-06 21:48:51.980984,
+433,2,let me know if you need anything,0,none,0.9825,2026-07-14 13:10:41.983899,
+434,24,i appreciate you taking the time to explain,0,none,0.9979,2026-06-28 04:45:51.986139,
+435,2,the new update fixed my issue thanks,0,none,0.9993,2026-05-29 00:29:59.988550,
+436,35,welcome to the server glad to have you,0,none,0.9842,2026-07-11 06:48:40.991343,
+437,7,congrats on the promotion well deserved,0,none,0.9839,2026-04-24 02:38:01.061919,
+438,26,thanks so much for your help,0,none,0.9969,2026-07-05 04:28:39.074626,
+439,24,that was a great match well played,0,none,0.9683,2026-05-04 22:24:21.077316,
+440,25,the new update fixed my issue thanks,0,none,0.9993,2026-05-19 00:36:06.082422,
+441,4,can you send me the file when you get a chance,0,none,0.9228,2026-06-24 23:35:12.097172,
+442,11,congrats on the promotion well deserved,0,none,0.9839,2026-07-09 10:00:11.099856,
+443,1,you're a disgusting waste of space,1,"toxic,insult",0.8203,2026-07-13 01:08:06.102067,"disgust,waste,re,space"
+444,5,welcome to the server glad to have you,0,none,0.9842,2026-07-10 10:36:59.104263,
+445,27,can you send me the file when you get a chance,0,none,0.9228,2026-06-28 16:08:35.106242,
+446,17,thanks so much for your help,0,none,0.9969,2026-06-27 01:33:02.108371,
+447,2,congrats on the promotion well deserved,0,none,0.9839,2026-07-15 01:04:49.110822,
+448,13,shut up nobody asked you,1,toxic,0.841,2026-05-11 20:37:29.112874,"shut,nobody"
+449,5,nice work on the project everyone,0,none,0.9174,2026-07-15 09:29:52.115023,
+450,12,thank you for being patient with me,0,none,0.998,2026-04-23 03:24:01.117726,
+451,6,you are so stupid and annoying,1,"toxic,obscene,insult",0.9996,2026-06-22 05:51:53.119966,"stupid,annoy"
+452,2,this tutorial explained it really well,0,none,0.98,2026-07-02 00:48:31.122141,
+453,9,let me know if you need anything,0,none,0.9825,2026-04-25 09:49:10.124450,
+454,35,can you send me the file when you get a chance,0,none,0.9228,2026-07-12 22:39:30.126859,
+455,23,the new update fixed my issue thanks,0,none,0.9993,2026-04-27 06:45:22.129118,
+456,2,looking forward to the weekend,0,none,0.9943,2026-05-07 19:56:33.131663,
+457,33,thanks for the quick response,0,none,0.9892,2026-04-22 08:52:59.133749,
+458,15,welcome to the server glad to have you,0,none,0.9842,2026-06-24 06:48:52.135825,
+459,13,this tutorial explained it really well,0,none,0.98,2026-06-25 21:04:55.138184,
+460,31,appreciate the feedback ill fix it,0,none,0.9938,2026-04-29 04:38:45.140280,
+461,36,you are the dumbest person here,0,none,0.8569,2026-07-09 09:40:41.142428,
+462,8,nobody likes you just go away,1,toxic,0.537,2026-07-09 05:05:12.144589,"lik,go away,go,nobody,away"
+463,24,does anyone know a good restaurant nearby,0,none,0.9915,2026-05-21 14:35:17.146604,
+464,40,does anyone know a good restaurant nearby,0,none,0.9915,2026-06-17 15:11:35.148771,
+465,27,thanks for the quick response,0,none,0.9892,2026-06-23 09:53:14.151260,
+466,3,you are worthless and useless,1,toxic,0.7372,2026-04-27 04:38:06.153516,"worthles,useles"
+467,2,good game everyone that was fun,0,none,0.9718,2026-07-09 18:09:34.155732,
+468,11,welcome to the server glad to have you,0,none,0.9842,2026-05-24 13:54:14.158820,
+469,21,congrats on the promotion well deserved,0,none,0.9839,2026-07-15 03:58:02.162177,
+470,30,have a great trip stay safe,0,none,0.9738,2026-05-27 12:26:13.165601,
+471,34,good game everyone that was fun,0,none,0.9718,2026-05-03 07:46:43.168496,
+472,11,congrats on the promotion well deserved,0,none,0.9839,2026-05-02 12:16:35.172498,
+473,21,you are so stupid and annoying,1,"toxic,obscene,insult",0.9996,2026-04-16 18:41:47.175909,"stupid,annoy"
+474,15,i appreciate you taking the time to explain,0,none,0.9979,2026-06-20 03:43:41.186070,
+475,19,the new update fixed my issue thanks,0,none,0.9993,2026-06-04 12:19:34.188794,
+476,15,you are worthless and useless,1,toxic,0.7372,2026-06-09 15:08:45.191677,"worthles,useles"
+477,15,can you send me the file when you get a chance,0,none,0.9228,2026-06-04 14:42:03.196768,
+478,40,you are the dumbest person here,0,none,0.8569,2026-05-29 17:35:09.200646,
+479,14,have a great trip stay safe,0,none,0.9738,2026-06-25 15:07:41.202957,
+480,5,get out of here loser,1,"toxic,insult",0.9475,2026-06-10 17:38:27.205336,"loser,get"
+481,37,does anyone know a good restaurant nearby,0,none,0.9915,2026-05-31 00:40:29.208267,
+482,4,nice work on the project everyone,0,none,0.9174,2026-06-18 13:25:42.210550,
+483,14,thanks for the quick response,0,none,0.9892,2026-06-30 17:02:12.213752,
+484,6,i appreciate you taking the time to explain,0,none,0.9979,2026-07-14 00:39:26.216430,
+485,12,congrats on the promotion well deserved,0,none,0.9839,2026-07-08 08:00:12.218811,
+486,25,congrats on the promotion well deserved,0,none,0.9839,2026-05-24 03:50:20.223287,
+487,36,nice work on the project everyone,0,none,0.9174,2026-07-15 04:22:31.227292,
+488,40,thank you for being patient with me,0,none,0.998,2026-07-14 17:24:15.229753,
+489,7,can you send me the file when you get a chance,0,none,0.9228,2026-04-21 07:39:23.232148,
+490,24,appreciate the feedback ill fix it,0,none,0.9938,2026-05-20 21:05:22.236268,
+491,34,looking forward to the weekend,0,none,0.9943,2026-07-09 03:59:55.239329,
+492,33,have a great trip stay safe,0,none,0.9738,2026-07-13 07:17:19.242568,
+493,28,thanks for the quick response,0,none,0.9892,2026-07-03 20:02:06.245166,
+494,29,thanks for the quick response,0,none,0.9892,2026-06-13 13:43:04.248879,
+495,16,congrats on the promotion well deserved,0,none,0.9839,2026-07-10 18:52:01.251538,
+496,10,great job on the presentation,0,none,0.9478,2026-06-18 13:06:43.256709,
+497,40,have a great trip stay safe,0,none,0.9738,2026-06-21 17:01:07.260999,
+498,17,i hate this stupid group,1,"toxic,obscene,insult",0.9996,2026-05-10 21:35:50.264601,"stupid,hate,group"
+499,7,does anyone know a good restaurant nearby,0,none,0.9915,2026-07-09 11:52:37.266792,
+500,20,you are the dumbest person here,0,none,0.8569,2026-04-20 02:07:43.269687,
+501,37,thank you for being patient with me,0,none,0.998,2026-06-20 19:04:15.271818,
+502,3,thanks for the quick response,0,none,0.9892,2026-07-10 04:54:28.273831,
+503,4,great job on the presentation,0,none,0.9478,2026-05-02 05:54:58.276619,
+504,24,good game everyone that was fun,0,none,0.9718,2026-06-01 23:36:35.278922,
+505,15,appreciate the feedback ill fix it,0,none,0.9938,2026-07-02 12:45:16.281055,
+506,28,great job on the presentation,0,none,0.9478,2026-07-13 16:28:55.283711,
+507,13,have a great trip stay safe,0,none,0.9738,2026-06-13 00:00:40.285996,
+508,34,thanks so much for your help,0,none,0.9969,2026-05-26 22:34:55.288097,
+509,35,get out of here loser,1,"toxic,insult",0.9475,2026-06-24 21:37:39.290858,"loser,get"
+510,34,great job on the presentation,0,none,0.9478,2026-06-11 08:46:14.296813,
+511,29,congrats on the promotion well deserved,0,none,0.9839,2026-05-24 15:33:34.299090,
+512,20,does anyone know a good restaurant nearby,0,none,0.9915,2026-06-23 09:51:19.301359,
+513,37,you're an idiot get lost,1,"toxic,insult",0.9981,2026-06-16 17:38:20.304003,"idiot,get lost,re idiot,re,get"
+514,33,welcome to the server glad to have you,0,none,0.9842,2026-05-23 02:03:45.306308,
+515,3,thanks for the quick response,0,none,0.9892,2026-07-03 09:52:47.308484,
+516,9,get lost you useless waste of time,1,toxic,0.7743,2026-07-11 23:50:32.312484,"get lost,waste,useles,get,lost"
+517,36,let me know if you need anything,0,none,0.9825,2026-06-11 00:01:09.315986,
+518,3,you're a disgusting waste of space,1,"toxic,insult",0.8203,2026-06-16 15:09:54.319071,"disgust,waste,re,space"
+519,37,let me know if you need anything,0,none,0.9825,2026-04-29 19:10:32.321373,
+520,31,you are worthless and useless,1,toxic,0.7372,2026-05-17 11:36:25.324009,"worthles,useles"
+521,4,nice work on the project everyone,0,none,0.9174,2026-05-05 04:54:14.327461,
+522,18,get out of here loser,1,"toxic,insult",0.9475,2026-05-27 19:55:35.330930,"loser,get"
+523,29,that was a great match well played,0,none,0.9683,2026-04-22 02:02:05.334423,
+524,34,you are worthless and useless,1,toxic,0.7372,2026-06-30 08:52:41.337962,"worthles,useles"
+525,1,nice work on the project everyone,0,none,0.9174,2026-05-23 13:49:43.340176,
+526,17,great job on the presentation,0,none,0.9478,2026-06-24 18:20:53.342238,
+527,35,can we reschedule the meeting,0,none,0.9308,2026-04-25 07:23:01.344923,
+528,37,i hate this stupid group,1,"toxic,obscene,insult",0.9996,2026-07-04 05:25:10.347455,"stupid,hate,group"
+529,8,thanks for the quick response,0,none,0.9892,2026-05-02 07:21:25.349654,
+530,19,you are worthless and useless,1,toxic,0.7372,2026-07-15 08:36:56.352357,"worthles,useles"
+531,21,have a great trip stay safe,0,none,0.9738,2026-07-08 15:42:44.354698,
+532,18,get lost you useless waste of time,1,toxic,0.7743,2026-06-21 15:34:35.356865,"get lost,waste,useles,get,lost"
+533,7,looking forward to the weekend,0,none,0.9943,2026-07-12 06:17:11.359594,
+534,18,i hate this stupid group,1,"toxic,obscene,insult",0.9996,2026-07-11 13:33:05.361704,"stupid,hate,group"
+535,21,you're a disgusting waste of space,1,"toxic,insult",0.8203,2026-07-12 16:32:54.363772,"disgust,waste,re,space"
+536,30,get out of here loser,1,"toxic,insult",0.9475,2026-06-26 15:18:37.370365,"loser,get"
+537,38,great job on the presentation,0,none,0.9478,2026-06-30 10:01:33.375162,
+538,21,nice work on the project everyone,0,none,0.9174,2026-07-04 19:38:31.378601,
+539,8,appreciate the feedback ill fix it,0,none,0.9938,2026-07-12 19:23:31.381761,
+540,24,have a great trip stay safe,0,none,0.9738,2026-04-21 03:41:41.384004,
+541,12,nice work on the project everyone,0,none,0.9174,2026-04-28 13:47:42.386940,
+542,6,thanks for the quick response,0,none,0.9892,2026-06-24 17:44:00.389520,
+543,19,you are worthless and useless,1,toxic,0.7372,2026-05-28 22:40:57.394842,"worthles,useles"
+544,36,can you send me the file when you get a chance,0,none,0.9228,2026-07-01 17:51:12.397497,
+545,20,have a great trip stay safe,0,none,0.9738,2026-05-09 05:19:58.399962,
+546,38,have a great trip stay safe,0,none,0.9738,2026-07-08 15:03:54.402511,
+547,2,welcome to the server glad to have you,0,none,0.9842,2026-06-22 20:04:27.405023,
+548,17,thanks for the quick response,0,none,0.9892,2026-06-02 08:10:30.407714,
+549,25,nice work on the project everyone,0,none,0.9174,2026-05-11 08:49:51.409930,
+550,34,you are the dumbest person here,0,none,0.8569,2026-07-08 23:10:08.412411,
+551,41,"this is a beautiful clean message, thanks for the help",0,none,0.9363,2026-07-14 13:21:25.939753,
+552,42,you are so stupid and worthless,1,"toxic,obscene,insult",0.9992,2026-07-14 13:21:59.504390,"stupid,worthles"
+553,42,shut up you idiot get lost,1,"toxic,obscene,insult",0.9999,2026-07-14 13:22:27.327625,"idiot,shut,get lost,get,lost"
+554,43,you are so stupid,1,"toxic,obscene,insult",1.0,2026-07-20 07:17:15.260311,stupid
+555,44,you are such a stupid moron,1,"toxic,obscene,insult",1.0,2026-07-20 07:31:20.682241,"stupid,moron"
+556,45,you are such a stupid moron,1,"toxic,obscene,insult",1.0,2026-07-20 07:35:58.480192,"stupid,moron"
+557,46,i am going to kill you and hurt your family,1,"toxic,threat",0.6552,2026-07-20 11:59:24.349999,"kill,going kill,going,family,hurt"
+558,46,i am going to kill you and hurt your family,1,"toxic,threat",0.6552,2026-07-20 12:00:17.724226,"kill,going kill,going,family,hurt"
+559,47,hello,0,none,0.9382,2026-07-20 12:05:03.017899,
+560,48,hello world,0,none,0.9537,2026-07-20 12:11:53.129630,
+561,49,you are such a stupid moron,1,"toxic,obscene,insult",1.0,2026-07-20 12:13:59.264700,"stupid,moron"
+562,50,I will find you and kill you and murder your whole family,1,"toxic,threat",0.6547,2026-07-20 12:33:50.286479,"kill,murder,find,family"
+563,51,You are an absolute idiot and a complete stupid fool,1,"toxic,obscene,insult",1.0,2026-07-20 12:33:50.318903,"idiot,stupid,fool,absolute,complete"
+564,52,you are such a stupid moron,1,"toxic,obscene,insult",1.0,2026-07-20 12:54:04.008642,"stupid,moron"
